@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Concussion Treatment San Jose, CA | Cerebral Health</title>
+  <meta name="description" content="Still struggling after a concussion? Cerebral Health offers advanced neurological rehabilitation, PEMF, and HBOT therapy in San Jose, CA. Book a free 20-minute consultation." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet" />
+
+  <!-- Tabler Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #042C53;
+      --navy-mid: #0C447C;
+      --blue: #185FA5;
+      --blue-light: #E6F1FB;
+      --blue-muted: #B5D4F4;
+      --teal: #1D9E75;
+      --teal-dark: #0F6E56;
+      --teal-light: #E1F5EE;
+      --text: #1a1a1a;
+      --text-muted: #5a5a5a;
+      --text-light: #888;
+      --border: rgba(0,0,0,0.1);
+      --bg: #ffffff;
+      --bg-soft: #f7f9fc;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 16px;
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    /* ── NAV ── */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 2rem;
+    }
+    .nav-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--navy);
+      text-decoration: none;
+    }
+    .nav-logo i { color: var(--blue); font-size: 22px; }
+    .nav-cta {
+      background: var(--teal);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-sm);
+      padding: 10px 20px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .nav-cta:hover { background: var(--teal-dark); }
+
+    /* ── HERO ── */
+    .hero {
+      background: var(--navy);
+      color: #fff;
+      padding: 5rem 2rem 4rem;
+    }
+    .hero-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 380px;
+      gap: 4rem;
+      align-items: center;
+    }
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--blue-muted);
+      background: rgba(255,255,255,0.08);
+      padding: 5px 12px;
+      border-radius: 100px;
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: 38px;
+      font-weight: 400;
+      line-height: 1.25;
+      color: #fff;
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--blue-muted);
+    }
+    .hero-desc {
+      font-size: 16px;
+      color: var(--blue-muted);
+      margin-bottom: 2rem;
+      max-width: 500px;
+    }
+    .hero-actions { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--teal);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-sm);
+      padding: 14px 28px;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn-primary:hover { background: var(--teal-dark); }
+    .hero-sub { font-size: 13px; color: #85B7EB; }
+
+    /* Hero form card */
+    .hero-form {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      color: var(--text);
+    }
+    .hero-form h3 {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+    .hero-form .form-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 1.25rem; }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 12px; font-weight: 500; color: var(--text-muted); margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .field input, .field select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-family: var(--font-body);
+      color: var(--text);
+      background: var(--bg-soft);
+      outline: none;
+    }
+    .field input:focus, .field select:focus { border-color: var(--blue); background: #fff; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .btn-submit {
+      width: 100%;
+      background: var(--blue);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-sm);
+      padding: 13px;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      margin-top: 4px;
+    }
+    .btn-submit:hover { background: var(--navy-mid); }
+    .form-privacy { font-size: 12px; color: var(--text-light); text-align: center; margin-top: 8px; display: flex; align-items: center; justify-content: center; gap: 4px; }
+
+    /* ── STATS ── */
+    .stats { background: var(--bg-soft); border-bottom: 1px solid var(--border); }
+    .stats-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 2.5rem 2rem;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      text-align: center;
+    }
+    .stat-num {
+      font-family: var(--font-display);
+      font-size: 36px;
+      font-weight: 400;
+      color: var(--navy);
+    }
+    .stat-label { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
+
+    /* ── SECTION WRAPPER ── */
+    .section { padding: 4rem 2rem; }
+    .section-inner { max-width: 980px; margin: 0 auto; }
+    .section-eyebrow {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 0.5rem;
+    }
+    .section h2 {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 400;
+      margin-bottom: 0.75rem;
+      color: var(--navy);
+    }
+    .section-desc { font-size: 15px; color: var(--text-muted); max-width: 580px; margin-bottom: 2rem; }
+
+    /* ── SYMPTOMS ── */
+    .symptoms-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .symptom-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      font-size: 14px;
+    }
+    .symptom-item i { color: var(--blue); font-size: 18px; flex-shrink: 0; }
+
+    /* ── TREATMENTS ── */
+    .treatments-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .treatment-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      background: #fff;
+    }
+    .treatment-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--blue-light);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+    .treatment-icon i { font-size: 22px; color: var(--blue); }
+    .treatment-card h3 { font-size: 15px; font-weight: 600; margin-bottom: 6px; color: var(--navy); }
+    .treatment-card p { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .testimonial-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem 1.5rem;
+      background: #fff;
+    }
+    .stars { color: #d4930f; font-size: 14px; margin-bottom: 10px; letter-spacing: 2px; }
+    .testimonial-card p { font-size: 14px; color: var(--text-muted); line-height: 1.65; margin-bottom: 10px; }
+    .testimonial-name { font-size: 13px; font-weight: 500; color: var(--text); }
+
+    /* ── TRUST BAR ── */
+    .trust-bar { background: var(--bg-soft); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .trust-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 1.75rem 2rem;
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .trust-item { display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--text-muted); }
+    .trust-item i { color: var(--teal); font-size: 17px; }
+
+    /* ── DOCTOR ── */
+    .doctor-section { background: var(--navy); color: #fff; padding: 4rem 2rem; }
+    .doctor-inner { max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .doctor-label { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--blue-muted); margin-bottom: 0.5rem; }
+    .doctor-inner h2 { font-family: var(--font-display); font-size: 26px; font-weight: 400; color: #fff; margin-bottom: 1rem; }
+    .doctor-inner p { font-size: 14px; color: var(--blue-muted); line-height: 1.75; margin-bottom: 1rem; }
+    .credentials { display: flex; flex-direction: column; gap: 10px; margin-top: 1.5rem; }
+    .credential { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: var(--blue-muted); }
+    .credential i { color: var(--teal); font-size: 18px; margin-top: 2px; flex-shrink: 0; }
+    .doctor-card {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+    }
+    .doctor-card .initials-circle {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: var(--blue-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 22px;
+      color: var(--navy);
+      margin-bottom: 1rem;
+    }
+    .doctor-card h4 { font-family: var(--font-display); font-size: 20px; font-weight: 400; color: #fff; margin-bottom: 4px; }
+    .doctor-card .title { font-size: 13px; color: var(--blue-muted); margin-bottom: 1rem; }
+    .doctor-card .bio { font-size: 13px; color: var(--blue-muted); line-height: 1.7; }
+
+    /* ── BOTTOM CTA ── */
+    .cta-section { padding: 5rem 2rem; text-align: center; background: var(--bg-soft); border-top: 1px solid var(--border); }
+    .cta-inner { max-width: 600px; margin: 0 auto; }
+    .cta-section h2 { font-family: var(--font-display); font-size: 30px; font-weight: 400; color: var(--navy); margin-bottom: 0.75rem; }
+    .cta-section p { font-size: 15px; color: var(--text-muted); margin-bottom: 2rem; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy);
+      color: var(--blue-muted);
+      padding: 2rem;
+      text-align: center;
+      font-size: 13px;
+    }
+    footer a { color: var(--blue-muted); text-decoration: underline; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 2rem; }
+      .hero h1 { font-size: 28px; }
+      .stats-inner { grid-template-columns: 1fr; gap: 1.5rem; }
+      .symptoms-grid { grid-template-columns: 1fr; }
+      .treatments-grid { grid-template-columns: 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .doctor-inner { grid-template-columns: 1fr; gap: 2rem; }
+      .trust-inner { gap: 1rem; }
+      .field-row { grid-template-columns: 1fr; }
+      .hero { padding: 3rem 1.25rem 2.5rem; }
+      .section { padding: 3rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" role="banner">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" aria-label="Cerebral Health home">
+        <i class="ti ti-brain" aria-hidden="true"></i>
+        Cerebral Health
+      </a>
+      <a href="#consultation" class="nav-cta">Book free consultation</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-eyebrow">Concussion &amp; Post-Concussion Syndrome · San Jose, CA</span>
+        <h1 id="hero-heading">
+          Still struggling <em>months after</em> your concussion?<br>
+          You don't have to keep waiting it out.
+        </h1>
+        <p class="hero-desc">
+          At Cerebral Health, our board-certified functional neurologists identify the root cause of your symptoms and build a personalised treatment plan — not just symptom management.
+        </p>
+        <div class="hero-actions">
+          <a href="#consultation" class="btn-primary">Book a free 20-minute consultation</a>
+        </div>
+        <p class="hero-sub" style="margin-top: 0.75rem;">
+          <i class="ti ti-video" aria-hidden="true" style="vertical-align:-2px;"></i>
+          Virtual or in-clinic · No obligation
+        </p>
+      </div>
+
+      <!-- Inline lead capture form -->
+      <div class="hero-form" id="consultation">
+        <h3>Book your free consultation</h3>
+        <p class="form-sub">A patient coordinator will follow up within 1 business day.</p>
+        <div class="field-row">
+          <div class="field">
+            <label for="fname">First name</label>
+            <input type="text" id="fname" placeholder="Jane" autocomplete="given-name" />
+          </div>
+          <div class="field">
+            <label for="lname">Last name</label>
+            <input type="text" id="lname" placeholder="Smith" autocomplete="family-name" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" placeholder="(555) 000-0000" autocomplete="tel" />
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" placeholder="jane@email.com" autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="concern">Primary concern</label>
+          <select id="concern">
+            <option value="">Select one…</option>
+            <option>Post-concussion symptoms</option>
+            <option>Traumatic brain injury</option>
+            <option>Dizziness / vertigo</option>
+            <option>Persistent headaches or migraines</option>
+            <option>Cognitive issues / brain fog</option>
+            <option>Balance disorders</option>
+            <option>Other neurological condition</option>
+          </select>
+        </div>
+        <button class="btn-submit" type="button" onclick="handleSubmit()">Request my free consultation →</button>
+        <p class="form-privacy">
+          <i class="ti ti-lock" aria-hidden="true"></i>
+          Your information is private and never shared.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats" role="region" aria-label="Key statistics">
+    <div class="stats-inner">
+      <div>
+        <div class="stat-num">3.8M</div>
+        <div class="stat-label">New concussion cases diagnosed annually in the US</div>
+      </div>
+      <div>
+        <div class="stat-num">50%</div>
+        <div class="stat-label">Of concussions go unreported or receive inadequate treatment</div>
+      </div>
+      <div>
+        <div class="stat-num">15+</div>
+        <div class="stat-label">Years of neurological treatment experience at Cerebral Health</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SYMPTOMS -->
+  <section class="section" style="background: #fff;" aria-labelledby="symptoms-heading">
+    <div class="section-inner">
+      <p class="section-eyebrow">Recognise these symptoms?</p>
+      <h2 id="symptoms-heading">Concussion symptoms don't always go away on their own</h2>
+      <p class="section-desc">
+        If you're experiencing any of the following weeks or months after a head injury, it's time for a proper neurological evaluation.
+      </p>
+      <div class="symptoms-grid">
+        <div class="symptom-item"><i class="ti ti-brain" aria-hidden="true"></i> Brain fog and difficulty concentrating</div>
+        <div class="symptom-item"><i class="ti ti-eye" aria-hidden="true"></i> Light sensitivity or blurry vision</div>
+        <div class="symptom-item"><i class="ti ti-activity" aria-hidden="true"></i> Persistent headaches or migraines</div>
+        <div class="symptom-item"><i class="ti ti-mood-sad" aria-hidden="true"></i> Anxiety, depression, or mood changes</div>
+        <div class="symptom-item"><i class="ti ti-rotate" aria-hidden="true"></i> Dizziness, vertigo, or poor balance</div>
+        <div class="symptom-item"><i class="ti ti-zzz" aria-hidden="true"></i> Sleep disturbances and chronic fatigue</div>
+        <div class="symptom-item"><i class="ti ti-ear" aria-hidden="true"></i> Ringing in the ears (tinnitus)</div>
+        <div class="symptom-item"><i class="ti ti-head-circuit" aria-hidden="true"></i> Memory loss or cognitive decline</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TREATMENTS -->
+  <section class="section" style="background: var(--bg-soft);" aria-labelledby="treatments-heading">
+    <div class="section-inner">
+      <p class="section-eyebrow">Our approach</p>
+      <h2 id="treatments-heading">We treat the cause — not just the symptoms</h2>
+      <p class="section-desc">
+        Cerebral Health uses the latest clinical neuroscience, vestibular rehabilitation, and neuroplasticity research. Our treatment plans are personalised — not one-size-fits-all.
+      </p>
+      <div class="treatments-grid">
+        <div class="treatment-card">
+          <div class="treatment-icon"><i class="ti ti-bolt" aria-hidden="true"></i></div>
+          <h3>PEMF Therapy</h3>
+          <p>Pulsed electromagnetic field therapy that stimulates neural pathways, reduces neuroinflammation, and supports cellular-level brain healing.</p>
+        </div>
+        <div class="treatment-card">
+          <div class="treatment-icon"><i class="ti ti-droplet" aria-hidden="true"></i></div>
+          <h3>Hyperbaric Oxygen (HBOT)</h3>
+          <p>Increases oxygen delivery to damaged brain tissue, promoting healing and reducing post-concussion inflammation in a pressurised chamber.</p>
+        </div>
+        <div class="treatment-card">
+          <div class="treatment-icon"><i class="ti ti-refresh" aria-hidden="true"></i></div>
+          <h3>Neurological Rehabilitation</h3>
+          <p>Targeted exercises that stimulate and rebuild neural connections affected by your injury — measurably improving brain function over time.</p>
+        </div>
+        <div class="treatment-card">
+          <div class="treatment-icon"><i class="ti ti-eye-check" aria-hidden="true"></i></div>
+          <h3>Vestibular Rehabilitation</h3>
+          <p>Specialised therapy for dizziness, balance disorders, and visual-vestibular mismatch — common but often unaddressed post-concussion symptoms.</p>
+        </div>
+        <div class="treatment-card">
+          <div class="treatment-icon"><i class="ti ti-report-medical" aria-hidden="true"></i></div>
+          <h3>Comprehensive Assessment</h3>
+          <p>In-depth neurological evaluation using advanced diagnostics to map exactly which brain systems have been affected by your injury.</p>
+        </div>
+        <div class="treatment-card">
+          <div class="treatment-icon"><i class="ti ti-chart-line" aria-hidden="true"></i></div>
+          <h3>Immersive Programme</h3>
+          <p>An intensive, multi-modality programme using cutting-edge technology to restore balance, cognition, and daily function for complex cases.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar" role="region" aria-label="Why choose Cerebral Health">
+    <div class="trust-inner">
+      <div class="trust-item"><i class="ti ti-rosette" aria-hidden="true"></i> Board-certified functional neurologists</div>
+      <div class="trust-item"><i class="ti ti-microscope" aria-hidden="true"></i> Evidence-based, research-backed treatments</div>
+      <div class="trust-item"><i class="ti ti-user-check" aria-hidden="true"></i> Personalised treatment plans</div>
+      <div class="trust-item"><i class="ti ti-video" aria-hidden="true"></i> Virtual or in-clinic consultations</div>
+      <div class="trust-item"><i class="ti ti-clock" aria-hidden="true"></i> 15+ years of neurological experience</div>
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <section class="section" style="background: #fff;" aria-labelledby="testimonials-heading">
+    <div class="section-inner">
+      <p class="section-eyebrow">Patient outcomes</p>
+      <h2 id="testimonials-heading">Real results from real patients</h2>
+      <p class="section-desc">Our patients come to us when conventional medicine hasn't worked. These are their words.</p>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <p>"Thanks to being under care I've noticed I no longer have headaches and it feels like my brain is working properly again!"</p>
+          <div class="testimonial-name">Post-concussion patient</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <p>"We went in for post-concussion for my athlete high school son. Highly recommend — excellent care from initial consultation all the way through treatment. My son feels the progress."</p>
+          <div class="testimonial-name">Parent of a student athlete</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <p>"My boyfriend has seen great results here. The doctor took the time to explain everything causing his pain. The staff makes you feel comfortable from the moment you walk in."</p>
+          <div class="testimonial-name">Patient family member</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <p>"I was struggling from sustaining a traumatic brain injury. The HBOT and the tools available at the center were a game changer for me. I wish I had found them sooner."</p>
+          <div class="testimonial-name">Traumatic brain injury patient</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCTOR -->
+  <section class="doctor-section" aria-labelledby="doctor-heading">
+    <div class="doctor-inner">
+      <div>
+        <p class="doctor-label">Meet your specialist</p>
+        <h2 id="doctor-heading">Led by one of the most experienced functional neurologists in the region</h2>
+        <p>Cerebral Health is built around the belief that complex neurological cases deserve better than the standard approach — which is often 10 to 15 years behind the current science.</p>
+        <p>We made a deliberate decision to build our practice around what works rather than what's covered by insurance, because for the complex cases we see, the standard approach often fails patients.</p>
+        <div class="credentials">
+          <div class="credential"><i class="ti ti-check" aria-hidden="true"></i> Board-certified Diplomate of the American Chiropractic Neurology Board (DACNB)</div>
+          <div class="credential"><i class="ti ti-check" aria-hidden="true"></i> Fellowship in Traumatic Brain Injury and Rehabilitation (FABBIR) — in progress</div>
+          <div class="credential"><i class="ti ti-check" aria-hidden="true"></i> Specialist in post-concussion syndrome, dizziness, and migraines</div>
+        </div>
+      </div>
+      <div class="doctor-card">
+        <div class="initials-circle" aria-hidden="true">MT</div>
+        <h4>Dr. Minh Tran</h4>
+        <p class="title">Clinic Director &amp; Functional Neurologist · Cerebral Health</p>
+        <p class="bio">Dr. Tran has over 15 years of experience treating complex neurological conditions. He specialises in neurological rehabilitation, vestibular rehabilitation, and metabolic strategies to restore his patients' health in the shortest time possible.</p>
+        <p class="bio" style="margin-top: 0.75rem;">His approach to concussion care focuses on identifying the root cause and providing personalised treatment plans to improve the well-being of his patients.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTTOM CTA -->
+  <section class="cta-section" aria-labelledby="cta-heading">
+    <div class="cta-inner">
+      <p class="section-eyebrow" style="text-align:center;">Take the first step</p>
+      <h2 id="cta-heading">You deserve care that actually works</h2>
+      <p>Schedule a complimentary 20-minute consultation with our patient care team — online or in-clinic in San Jose, CA.</p>
+      <a href="#consultation" class="btn-primary" style="font-size: 16px; padding: 15px 36px;">Book my free consultation →</a>
+      <p style="margin-top: 1rem; font-size: 13px; color: var(--text-light);">
+        <i class="ti ti-phone" aria-hidden="true" style="vertical-align:-2px;"></i>
+        Prefer to call? Reach our patient coordinators directly at <strong>mycerebral.com</strong>
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <p>© 2025 Cerebral Health · San Jose, CA · <a href="https://mycerebral.com" target="_blank" rel="noopener">mycerebral.com</a></p>
+    <p style="margin-top: 6px; font-size: 12px; opacity: 0.6;">This page is a portfolio demonstration built by Ron Corona. Content sourced from mycerebral.com for illustrative purposes.</p>
+  </footer>
+
+  <script>
+    function handleSubmit() {
+      const fname = document.getElementById('fname').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const concern = document.getElementById('concern').value;
+
+      if (!fname || !phone || !email || !concern) {
+        alert('Please fill in all fields before submitting.');
+        return;
+      }
+
+      const btn = document.querySelector('.btn-submit');
+      btn.textContent = '✓ Request received — we\'ll be in touch soon!';
+      btn.style.background = '#1D9E75';
+      btn.disabled = true;
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  </script>
+
+</body>
+</html>
